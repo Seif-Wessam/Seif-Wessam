@@ -27,17 +27,17 @@ The application remains under active development. Current priorities include bro
 
 ## Professional experience
 
-### Nestlé Research — Environmental data analysis
+### Nestlé Research - Environmental data analysis
 
 Developed tools supporting farm-level greenhouse-gas assessments and agricultural data exploration. Applied experimental design and sensitivity analysis to investigate emissions drivers.
 
 Worked with sustainability analysts to prioritize functionality, improve calculation speed and integrate visualizations for users who do not program.
 
-### Hydrique Ingénieurs — Hydrological data analysis
+### Hydrique Ingénieurs - Hydrological data analysis
 
 Worked on radar-based rainfall and discharge forecasting, automated model comparisons and error analysis using environmental time series.
 
-### Kudelski Group — Agricultural sensors and machine learning
+### Kudelski Group - Agricultural sensors and machine learning
 
 Developed irrigation and soil-infiltration analysis tools, evaluated sensor data and built insect-detection computer vision prototypes.
 
