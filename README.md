@@ -1,12 +1,14 @@
 <div align="center">
 
-# Seif Hamed
+<div align="center">
 
-### Data Science · Data Engineering · AI Applications
+<img src="./profile-banner.png" alt="Seif Hamed — Data Science, Engineering and AI" width="100%" />
 
 EPFL MSc graduate · Lausanne, Switzerland
 
 [LinkedIn](https://www.linkedin.com/in/seif-hamed-a9ba30231/) · [Portfolio](https://seif-wessam.github.io/world-population-interactive-visualisation/) · [Email](mailto:seifhamedw@gmail.com)
+
+</div>
 
 </div>
 
